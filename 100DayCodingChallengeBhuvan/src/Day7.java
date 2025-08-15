@@ -1,0 +1,81 @@
+//Based on the input value of N, the program must print the pattern described below.
+//
+//
+//
+//Input Format:
+//
+//
+//First line will contain the value of N.
+//
+//
+//
+//Output Format:
+//
+//
+//N lines will contain the number pattern as described below with each value separated by a single space.
+//
+//
+//
+//Boundary Conditions:
+//
+//
+//        1 <= N <= 50
+//
+//
+//
+//Example Input/Output 1:
+//
+//
+//Input:
+//
+//
+//        5
+//
+//
+//
+//Output:
+//
+//
+//        1 6 10 13 15
+//        2 7 11 14
+//        3 8 12
+//        4 9
+//        5
+//
+//
+//
+//Example Input/Output 2:
+//
+//
+//Input:
+//
+//
+//        3
+//
+//
+//
+//Output:
+//
+//
+//        1 4 6
+//        2 5
+//        3
+//
+//
+import java.util.*;
+public class Day7 {
+    public static void main(String[] args){
+        Scanner sc= new Scanner(System.in);
+        int n = sc.nextInt();
+
+        for(int i= 1 ; i <=n ; i++){
+            int add=0;
+            System.out.print(i + " ");
+            for(int j = i ; j<n;j++){
+                add = add + n-j+i;
+                System.out.print((i+add)+" ");
+            }
+            System.out.println();
+        }
+    }
+}
